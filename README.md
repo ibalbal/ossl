@@ -39,5 +39,5 @@
 ### 1. 快捷安装 (推荐)
 如果您已有 Token 和驱动类型，直接运行：
 ```bash
-curl -fsSL [[https://get.ossl.cn/index.sh](https://get.ossl.cn/index.sh)](https://get.ossl.cn/index.sh) | bash -s -- type key
+curl -fsSL https://get.ossl.cn/index.sh | bash -s -- type key
 ```
